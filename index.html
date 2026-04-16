@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Página única — projeto teste no GitHub" />
+    <title>Teste · Uma página</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">teste</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav class="nav" id="menu-principal" aria-label="Principal">
+          <ul class="nav-list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section id="inicio" class="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow">Repositório no GitHub</p>
+          <h1>Site de uma página</h1>
+          <p class="lede">
+            HTML, CSS e JavaScript estáticos — simples de editar, fácil de publicar no GitHub Pages.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sobre">Conhecer</a>
+            <a class="btn btn-ghost" href="https://github.com/RodrigoTriginelli/teste" rel="noopener noreferrer"
+              >Ver no GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section">
+        <div class="container narrow">
+          <h2>Sobre este projeto</h2>
+          <p>
+            Esta página é um ponto de partida: você pode trocar textos, cores em
+            <code>styles.css</code> e comportamentos em <code>script.js</code> sem ferramentas de build.
+          </p>
+          <ul class="feature-list">
+            <li>Layout responsivo e tipografia legível</li>
+            <li>Menu colapsável em telas pequenas</li>
+            <li>Rolagem suave entre seções</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contato" class="section section-alt">
+        <div class="container narrow">
+          <h2>Contato</h2>
+          <p>Substitua este bloco por um formulário, e-mail ou links sociais.</p>
+          <p class="muted">Feito para aprender Git, GitHub e Cursor.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="ano"></span> Rodrigo Triginelli. Projeto de teste.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
